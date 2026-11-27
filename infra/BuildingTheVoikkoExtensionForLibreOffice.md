@@ -10,7 +10,7 @@ First, ensure that you have universal binaries of the things that both `hfst-osp
 /opt/local/etc/macports/variants.conf
 ```
 
-(see [http://trac.macports.org/wiki/howto/buildUniversal] for more details,
+(see <http://trac.macports.org/wiki/howto/buildUniversal> for more details,
 including how to add more architectures for the universal build.)
 
 **NB!** LibreOffice 4 still supports MacOSX on PPC all the way back to Tiger. To

@@ -156,7 +156,7 @@ Solution: More explicit names, clear file naming conventions
 - every target checks for the existence of the required source files
 - if the resources do not exist, print an error message, listing the missing files
 - we need to visualise the depenedencies - the makefiles are too complex
-  \*\* [http://search.cpan.org/~srezic/GraphViz-Makefile-1.15/Makefile.pm] - a perl
+  \*\* <http://search.cpan.org/~srezic/GraphViz-Makefile-1.15/Makefile.pm> - a perl
   module to produce Graph Viz output files diagramming Makefiles
 
 Make is not utilised

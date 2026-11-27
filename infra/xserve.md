@@ -2,18 +2,18 @@
 
 **TODO! update this page!**
 
-Divvun runs divvun/giellatekno's jabber server, hosts the websites [http://divvun.no], [http://divvun.org], [http://giellatekno.uit.no], [http://giellatekno.uit.no/bugzilla] and [http://dicts.uit.no]. It serves as the corpus conversion server. It also runs an instance of SubEthaEdit.
+Divvun runs divvun/giellatekno's jabber server, hosts the websites <http://divvun.no>, <http://divvun.org>, <http://giellatekno.uit.no>, <http://giellatekno.uit.no/bugzilla> and <http://dicts.uit.no>. It serves as the corpus conversion server. It also runs an instance of SubEthaEdit.
 
 ## Web sites
 
-The sites [http://divvun.no] and [http://divvun.org] are updated with these lines in the crontab of the user sd on divvun.no
+The sites <http://divvun.no> and <http://divvun.org> are updated with these lines in the crontab of the user sd on divvun.no
 
 ```
 15 20 * * * source $HOME/.bash_profile && svn up $GTHOME && svn up $GTBIG && static-divvun.py --sitehome $GTHOME/xtdoc/techdoc --destination ~/Sites/ en && rm ~/Sites/index.html; svn up $GTHOME && static-divvun.py --sitehome $GTHOME/xtdoc/divvun --destination ~/Sites/ fi no se smj sma sv en
 15 18 * * * source $HOME/.bash_profile && svn up $GTHOME && static-divvun.py --sitehome $GTHOME/xtdoc/divvun.org --destination ~/divvun.org/ en
 ```
 
-The sites [http://giellatekno.uit.no], [http://dicts.uit.no] and [http://oahpa.no] are updated with these lines in the crontab of the user gtuit on divvun.no
+The sites <http://giellatekno.uit.no>, <http://dicts.uit.no> and <http://oahpa.no> are updated with these lines in the crontab of the user gtuit on divvun.no
 
 ```
 00 10,18,23 * * * source $HOME/.bash_profile && svn up $GTHOME && svn up $GTBIG && static-divvun.py --sitehome $GTHOME/xtdoc/gtuit --destination ~/Sites/ en

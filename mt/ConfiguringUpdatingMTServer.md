@@ -14,7 +14,7 @@ The translation daemon/server is running under the user "apy" on the
 server gtweb (gtweb.uit.no), and the html pages also reside under the
 home directory of that user (hosted by the regular Apache server). The
 whole configuration is hosted in git as
-[https://github.com/unhammer/gtweb-apy-conf#readme] where you can read
+<https://github.com/unhammer/gtweb-apy-conf#readme> where you can read
 more about how to install new pairs, update the code for
 apertium-apy/apertium-html-pages, or reinstall everything in case the
 server explodes.

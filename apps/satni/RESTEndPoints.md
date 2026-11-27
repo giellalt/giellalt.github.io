@@ -4,7 +4,7 @@ REST points are called in file at $GTHOME/apps/risten2/frontend/assets/js/compon
 
 ## Dictionaries
 
-[https://satni.uit.no/satnibackend/dictionaries] returns list of dictionaries and terminilogies in satni database. It also returns localized names for diciotnaries and terminologies in north sami, julev sami, south sami, swedish and norwegian. Below is the response given today:
+<https://satni.uit.no/satnibackend/dictionaries> returns list of dictionaries and terminilogies in satni database. It also returns localized names for diciotnaries and terminologies in north sami, julev sami, south sami, swedish and norwegian. Below is the response given today:
 
 ```json
 [

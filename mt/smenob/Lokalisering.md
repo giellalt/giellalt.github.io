@@ -1,6 +1,6 @@
 # Lokalisering
 
-Her skriv vi inn lokalisering til [https://gtweb.uit.no/jorgal] -sida
+Her skriv vi inn lokalisering til <https://gtweb.uit.no/jorgal> -sida
 
 ## Instruksjon
 

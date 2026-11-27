@@ -13,7 +13,7 @@ At present, Trond Trosterud and Trond Tynnøl are the ones looking at this.
 - The structures of esp-sme and sme-esp parts are some different. Anyway, we are first working on the esp-sme part.
 - Future sendings will include a big amount of new words-lemmas. This means that UiT are not receiving constantly new versions.
 - Needed paradigms are:
-  - verb conjugation (this is the most important one). An example of the output needed: You access the Web Dictionary of the Real Academy of Spanish here: [http://dle.rae.es] -- If you search, for example: **investigar** verb, you will find the button conjugar beside the word. You push conjugar and the whole conjugation paradigm pops-up. This function implemented, the inflection part can be obviated in NDS.
+  - verb conjugation (this is the most important one). An example of the output needed: You access the Web Dictionary of the Real Academy of Spanish here: <http://dle.rae.es> -- If you search, for example: **investigar** verb, you will find the button conjugar beside the word. You push conjugar and the whole conjugation paradigm pops-up. This function implemented, the inflection part can be obviated in NDS.
   - noun gender
   - adjective gender
 

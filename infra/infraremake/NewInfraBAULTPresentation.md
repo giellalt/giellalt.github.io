@@ -418,7 +418,7 @@ On a slightly longer scale there are plans for:
 - it is scalable and extendable
 - it provides a short distance from development to tools for the language community
 
-More info at [https://giellalt.uit.no/infra/GettingStarted.html] \\
+More info at <https://giellalt.uit.no/infra/GettingStarted.html> \\
 and [https://giellalt.uit.no/infra/infraremake/index.html]
 
 ## Thank you! Kiitos!

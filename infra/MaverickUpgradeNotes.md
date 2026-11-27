@@ -60,7 +60,7 @@ For general info on how to build HFST, see [this page](compiling_HFST3.html).
 ---
 
 Footnotes:
-[#1] see [https://bugs.launchpad.net/libmemcached/+bug/1216521/comments/2] for
+[#1] see <https://bugs.launchpad.net/libmemcached/+bug/1216521/comments/2> for
 further details
 [#2] see
 [http://mathematica.stackexchange.com/questions/34692/mathlink-linking-error-after-os-x-10-9-mavericks-upgrade]

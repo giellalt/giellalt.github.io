@@ -31,14 +31,14 @@ langs/sme/tools/mt/apertium/disambiguation-mt-gt.cg3, og taggane endra
 ved programmet =cg-relabel=. Planen er at dette programmet seinare
 skal kunna handtera kompilerte CG-ar slik at me kan bruka den
 installerte rlx.bin-fila, men enn så lenge må sme-nob ha tilgang til
-kjeldefila, og bruka ein [[https://github.com/unhammer/vislcg3/tree/tag-mangler][fork av vislcg3]].
+kjeldefila, og bruka ein [fork av vislcg3](https://github.com/unhammer/vislcg3/tree/tag-mangler).
 
 Eg har òg brukt litt tid på å leggja til ord, transferreglar og
 lex.sel-reglar der eg såg ting som mangla. Eg har brukt
 parallellkorpuset frå freetext til testing, og for lex.sel ser eg at
 eg ofte får gode resultat ved å berre sjå på enkle kontekstar i
 parallellteksta, samtidig som det er svært mange ord me manglar
-lex.sel-reglar for. Difor brukte eg litt tid siste veka på å [[https://github.com/unhammer/learn-lex-rules][setja opp]]trening av lex.sel-reglar frå parallelltekst, men dette blei eg ikkje
+lex.sel-reglar for. Difor brukte eg litt tid siste veka på å [setja opp](https://github.com/unhammer/learn-lex-rules) trening av lex.sel-reglar frå parallelltekst, men dette blei eg ikkje
 ferdig med.
 
 - TODO Evaluering

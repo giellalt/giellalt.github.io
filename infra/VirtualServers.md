@@ -39,19 +39,19 @@ Each machine is documented below.
 
 - Running services:
   - oahpa
-    - sme_oahpa_project ([http://oahpa.no/davvi/])
-    - sms_oahpa_project ([http://oahpa.no/nuorti/])
-    - sma_oahpa_project ([http://oahpa.no/aarjel/])
-    - sjd_oahpa_project ([http://oahpa.no/kiilt/])
-    - smn_oahpa_project ([http://oahpa.no/aanaar/])
-    - est_oahpa_project ([http://oahpa.no/eesti/])
-    - vro_oahpa_project ([http://oahpa.no/voro/])
-    - fkv_oahpa_project ([http://oahpa.no/kveeni/])
-    - myv_oahpa_project ([http://oahpa.no/erzya/])
-    - crk_oahpa_project ([http://oahpa.no/nehiyawetan/])
+    - sme_oahpa_project (<http://oahpa.no/davvi/>)
+    - sms_oahpa_project (<http://oahpa.no/nuorti/>)
+    - sma_oahpa_project (<http://oahpa.no/aarjel/>)
+    - sjd_oahpa_project (<http://oahpa.no/kiilt/>)
+    - smn_oahpa_project (<http://oahpa.no/aanaar/>)
+    - est_oahpa_project (<http://oahpa.no/eesti/>)
+    - vro_oahpa_project (<http://oahpa.no/voro/>)
+    - fkv_oahpa_project (<http://oahpa.no/kveeni/>)
+    - myv_oahpa_project (<http://oahpa.no/erzya/>)
+    - crk_oahpa_project (<http://oahpa.no/nehiyawetan/>)
   - others
-    - konteaksta ([http://oahpa.no/konteaksta/])
-    - kuvsje ([http://kuvsje.oahpa.no/])
+    - konteaksta (<http://oahpa.no/konteaksta/>)
+    - kuvsje (<http://kuvsje.oahpa.no/>)
 
 ## gtdict.uit.no
 
@@ -89,13 +89,13 @@ Each machine is documented below.
 
 - Running services:
   - korp
-    - sme, smj, sma, smn, sms, nob_parallel and fin_parallel ([http://gtweb.uit.no/korp])
-    - fkv, fit, vep, vro, fkv_parallel ([http://gtweb.uit.no/f_korp/])
-    - kpv, koi, udm, mdf, myv, mrj, mhr ([http://gtweb.uit.no/u_korp/])
-    - tyv ([http://gtweb.uit.no/tyv_korp/])
+    - sme, smj, sma, smn, sms, nob_parallel and fin_parallel (<http://gtweb.uit.no/korp>)
+    - fkv, fit, vep, vro, fkv_parallel (<http://gtweb.uit.no/f_korp/>)
+    - kpv, koi, udm, mdf, myv, mrj, mhr (<http://gtweb.uit.no/u_korp/>)
+    - tyv (<http://gtweb.uit.no/tyv_korp/>)
   - others
-    - gïelese ([http://gielese.no/])
-    - Jorgal/MT-testing/Apertium ([https://gtweb.uit.no/jorgal/])
+    - gïelese (<http://gielese.no/>)
+    - Jorgal/MT-testing/Apertium (<https://gtweb.uit.no/jorgal/>)
     - cgi-bin
     - webdicts
 

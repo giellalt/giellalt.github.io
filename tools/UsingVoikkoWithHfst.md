@@ -43,7 +43,7 @@ To build and test:
 This can be done with a simple installation of an extesion. The steps are as follows:
 
 - download :
-  - one of the spellers at [http://divvun.no/libreofficeoxt.html], or
+  - one of the spellers at <http://divvun.no/libreofficeoxt.html>, or
   - [the default Finnish Voikko with HFST support](https://divvun.no/static_files/voikko-macosx106-i386-static.oxt) - 3 Mb
 - Install the addition in OpenOffice / LibreOffice
   - start `OpenOffice / LibreOffice`

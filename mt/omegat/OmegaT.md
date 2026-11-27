@@ -25,7 +25,7 @@ The idea is to offer a set of ready-made folders, perhaps in two different forma
 1. as a one-time downloading of a zipped file archive
 1. as svn checkout (via Tortoise on Windows) for access to updates
 
-For the time being, the folders are at [https://gtsvn.uit.no/biggies/trunk/mt/omegat/].
+For the time being, the folders are at <https://gtsvn.uit.no/biggies/trunk/mt/omegat/>.
 
 The idea is to put the following resources into the following subdirectories:
 

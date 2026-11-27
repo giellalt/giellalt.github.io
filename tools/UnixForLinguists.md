@@ -241,7 +241,7 @@ will not turn n-list2 into a file called oldfiles. Instead it will move the file
 
 ## Regular expressions
 
-We use regular expressions to search for classes of characters. As a test document you may take the file _eng_vaalit2012.txt_ in the catalogue [https://gtsvn.uit.no/langtech/trunk/courses/unix_korpus/]. Download the file. If you use a Mac and has set up the folder as above, and you stand in the unixcourse folder, you may copy the file to the folder unixcourse with the command
+We use regular expressions to search for classes of characters. As a test document you may take the file _eng_vaalit2012.txt_ in the catalogue <https://gtsvn.uit.no/langtech/trunk/courses/unix_korpus/>. Download the file. If you use a Mac and has set up the folder as above, and you stand in the unixcourse folder, you may copy the file to the folder unixcourse with the command
 
 ```
 cp ../Downloads/eng_vaalit2012.txt .

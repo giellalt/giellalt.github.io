@@ -8,7 +8,7 @@ for vislcg are still available in older revisions. Vislcg3 is
 constantly developing and for vislcg3 documentation we recommend the
 online documentation at
 [edu.visl.dk/cg3/single/](https://edu.visl.dk/cg3/single/) (the full
-page is (edu.visl.dk)[https://edu.visl.dk]. Here, we only document
+page is [edu.visl.dk](https://edu.visl.dk)). Here, we only document
 installation and basic usage.
 
 ## Installation

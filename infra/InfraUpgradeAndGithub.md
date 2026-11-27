@@ -79,7 +79,7 @@ makes it necessary to be able to administer all repositories collectively.
 
 ### Procedure for moving
 
-See [https://github.com/subethaedit/UniversalDetector]. Follow that receipt for
+See <https://github.com/subethaedit/UniversalDetector>. Follow that receipt for
 each language in each `langs` dir. Then run the following commands:
 
 ```

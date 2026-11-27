@@ -33,7 +33,7 @@ To setup these tools, you use the **Setup.exe** tool that you used to install Cy
 
 ## Py-Yaml
 
-To install py-yaml, go to [http://pyyaml.org/wiki/PyYAML], download the tar.gz package, and follow the instructions on that page.
+To install py-yaml, go to <http://pyyaml.org/wiki/PyYAML>, download the tar.gz package, and follow the instructions on that page.
 
 ## Saxon
 

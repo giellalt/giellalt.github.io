@@ -5,8 +5,8 @@
 These sites are built on the [xserve](xserve.html)
 
 - [http://giellatekno.uit.no]
-- [http://divvun.no] - ingen Last Published (TODO: fix)
-- [https://giellalt.uit.no] - ingen Last Published (TODO: fix)
+- <http://divvun.no> - ingen Last Published (TODO: fix)
+- <https://giellalt.uit.no> - ingen Last Published (TODO: fix)
 - [http://oahpa.no]
 - [http://dicts.uit.no]
 

@@ -74,7 +74,7 @@ Most projects are not allowed to provide click-in-text facility: valks, sanit, s
 - Northern Sami [https://se.wikipedia.org/]
 
 - [http://saan.oahpa.no/read/]
-- [http://baakoeh.oahpa.no/read/] - [https://samediggi.no/sorsamisk]
+- <http://baakoeh.oahpa.no/read/> - [https://samediggi.no/sorsamisk]
 - [http://saanih.oahpa.no/read/]
 
 [http://sanat.oahpa.no/read/]

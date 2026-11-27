@@ -6,7 +6,7 @@ Besides the improvements (and not-so-improved features) it provides, it is also 
 
 ## Major wins
 
-- our UTF-8 problems in bash are gone! Type æøå, delete one, and continue typing - it all works as it should:) Now, if only Apple could give us a decent META key... (see [http://www.snark.de/index.cgi/0006] for one work-around)
+- our UTF-8 problems in bash are gone! Type æøå, delete one, and continue typing - it all works as it should:) Now, if only Apple could give us a decent META key... (see <http://www.snark.de/index.cgi/0006> for one work-around)
 - very easy screen sharing for helping each other - now we can just show the screen to each other when we explain a problem
 - better support for collaboration through iCal and the CalDav server, as well as other Leopard server features
 - [hunspell](http://hunspell.sourceforge.net) compiles - horray for the updated standard conformance and new compilers!
