@@ -2,6 +2,23 @@
 
 Denne sida listar opp ting vi vil forbetre, legge til eller utprøve i NDS.
 
+## Forbetringar utanfor ordboksfilene 
+
+
+### IPA
+
+Klikk på eit symbol og få translitterasjon
+
+TODO: Gå attende i svn-historia og få fram IPA-fst-en (i dag er den endra til eit ortografisk output). Som alternativ kunne vi vurdere Wiktionary sitt skript.
+
+### Ny logo (og mindre logo for Reader)
+
+Status: TODO
+
+
+
+## Forbetringar i eller knytt til ordboksfilene
+
 ### Bøying av talord i smnfin, finX
 
 Dette fungerer i smenob (_vihtta, guhtta_) og i fkvnob (_viisi, kuusi_), smanob (_vijhte, govhte_) men ikkje for smnfin (_vittâ, kuttâ_) eller finsmn, finnob (_viisi, kuusi_).
@@ -20,15 +37,15 @@ TODO: Legge til paradigmer.
 ... finst no for sanit, men ikkje for andre språk (t.d. smn)
 
 
-### IPA
 
-Klikk på eit symbol og få translitterasjon
+### Legge til stavekontroll i framleggsvindauget
 
-TODO: Gå attende i svn-historia og få fram IPA-fst-en (i dag er den endra til eit ortografisk output). Som alternativ kunne vi vurdere Wiktionary sitt skript.
+Vi kan t.d. gjere slik:
 
-### Ny logo (og mindre logo for Reader)
+1. For dei tilfella der vi **ikkje** finn ordet i ordboka xxxyyy:
+   1. **Send ordet til analysatoren for yyy**, sjekk for treff. Viss "ja", foreslå å bytte retning. Viss nei:
+   2. **Send ordet til stavekontrollen for xxx**, og gjer framlegg om **det første** rettingsframlegget.
 
-Status: TODO
 
 ### Synleggjera alternative skrivemåtar
 
@@ -40,13 +57,7 @@ Ny politikk: to lemma:
 Vi legg variantane til i xml-fila under lg (l_var?) med ein attributt som viser kva variant det er for generering (v2, v3, ...).
 Så vert det generert ulikt paradigme avhengig av kva variant ein trykkar på. Vi legg berre til variantar av lemma, ikkje av omsetjingar.
 
-### Legge til stavekontroll i framleggsvindauget
 
-Vi kan t.d. gjere slik:
-
-1. For dei tilfella der vi **ikkje** finn ordet i ordboka xxxyyy:
-   1. **Send ordet til analysatoren for yyy**, sjekk for treff. Viss "ja", foreslå å bytte retning. Viss nei:
-   2. **Send ordet til stavekontrollen for xxx**, og gjer framlegg om **det første** rettingsframlegget.
 
 # TING VI ALLEREIE HAR GORT
 
