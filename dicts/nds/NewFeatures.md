@@ -5,6 +5,19 @@ Denne sida listar opp ting vi vil forbetre, legge til eller utprøve i NDS.
 ## Forbetringar utanfor ordboksfilene 
 
 
+
+### Skecth engine-funksjonalitet for NDS
+
+Mål: Bruke den grammatiske analysen av korpus til å gje relevante
+eksempelsetningar før mindre relevante.
+
+Mogleg arbeidsplan:
+
+1. Spesifisere grammatiske rammer for ulike ordklasser
+2. Hente spesifikke valensrammer frå grammatikkontrollarbeidet
+3. Lange eit oppsett for å få dette til å gje eksempelsetningar
+
+
 ### IPA
 
 Klikk på eit symbol og få translitterasjon
