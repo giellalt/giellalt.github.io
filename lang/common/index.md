@@ -23,6 +23,10 @@ There is machinery in place to handle systematic variation in things like **orth
 - Dialectal variation (TBW)
 - Geographic variation (TBW)
 
+## Constraint grammar
+
+(documentation to course spring 2027 in here, forthcoming)
+
 ## Shared resources
 
 Description of [how to set up](SharedResources.md) shared resources.
