@@ -32,12 +32,6 @@ Status: TODO
 
 ## Forbetringar i eller knytt til ordboksfilene
 
-### Bøying av talord i smnfin, finX
-
-Dette fungerer i smenob (_vihtta, guhtta_) og i fkvnob (_viisi, kuusi_), smanob (_vijhte, govhte_) men ikkje for smnfin (_vittâ, kuttâ_) eller finsmn, finnob (_viisi, kuusi_).
-
-TODO: Legge til paradigmer.
-
 ### Bøying av pronomen i smnfin
 
 - Blir bøygd:
@@ -72,9 +66,15 @@ Så vert det generert ulikt paradigme avhengig av kva variant ein trykkar på. V
 
 
 
-# TING VI ALLEREIE HAR GORT
+# TING VI ALLEREIE HAR GJORT
 
 Her kjem ting vi allereie har gjort.
+
+### Bøying av talord i smnfin, finX
+
+Dette fungerer i smenob (_vihtta, guhtta_) og i fkvnob (_viisi, kuusi_), smanob (_vijhte, govhte_) men ikkje for smnfin (_vittâ, kuttâ_) eller finsmn, finnob (_viisi, kuusi_).
+
+Gjort: La til paradigmer.
 
 #### Etymologi
 
