@@ -41,6 +41,13 @@ Use the command `find analysed/ -name "*.jsonl" -delete` to delete all the `.jso
 if desired.
 
 
+## Downloading closed corpora
+
+For downloading our closed corpora, the process is exactly the same: `cd` to the directory,
+and run the script from giella-core. The first time, you will be asked to authenticate
+with github. This is to verify that you have access to the corpus.
+
+
 ## Administrators of cloudanalysis, and developers
 
 Start here: [giellalt/cloudanalysis](https://github.com/giellalt/cloudanalysis).
