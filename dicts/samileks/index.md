@@ -5,24 +5,16 @@ Denne sida inneheld intern dokumentasjon for samisk leksikografisk
 senter
 
 - [Offisiell heimeside på UiT](https://uit.no/research/samileks)
-- Intern dokumentasjon for samiske ordbøker:
-  - [nordsamisk](https://giellalt.github.io/dict-sme/), [sørsamisk](https://giellalt.github.io/dict-sma/)
-  - [nordsamisk-norsk](https://giellalt.github.io/dict-sme-nob/),
-    [norsk-nordsamisk](https://giellalt.github.io/dict-nob-sme/), 
-    [nordsamisk-finsk](https://giellalt.github.io/dict-sme-fin/),
-    [finsk-nordsamisk](https://giellalt.github.io/dict-fin-sme/), 
-    [nordsamisk-spansk](https://giellalt.github.io/dict-sme-spa/),
-    [spansk-nordsamisk](https://giellalt.github.io/dict-spa-sme/), 
-  - [sørsamisk-norsk/svensk](https://giellalt.github.io/dict-sma-mul/), 
-    [norsk-sørsamisk](https://giellalt.github.io/dict-nob-sma/), 
-	[svensk-sørsamisk](https://giellalt.github.io/dict-swe-sma/), 
     
 ## Lenkjer til ressursar
+
 
 - [Bibliografi over samiske og andre ordbøker](bibliografi.html)
 - [Om arbeid i XMLMind](OmXMLMind.md) (Sjå også under kvar ordbok)
 
 ## Videoar
+
+<div class="twocolumn" markdown="1">
 
 - [Video om enkel søk i SIKOR via
   Korp](https://www.youtube.com/watch?v=xckAozWQIR4) (se også - [Søk i Korp](https://giellalt.github.io/lang/common/Korp_usage.html))
@@ -37,20 +29,7 @@ Videoer fra det forrige grensesnittet
 - [Video: Legge til eksempel](https://uit.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=514c2e35-7c8c-4d01-983b-b4d40064c3d8&start=0)
 - [Video: Legge til dialekt](https://uit.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f299c291-9f1d-4648-968e-b4d400628a81&start=0)
 
-
-## Arrangement
-
-### Kommande
-
-- [9.-12.12.2026: Arbeidsseminar om einspråkleg leksikografi, A3012, SVHUM, Tromsø](https://giellalt.github.io/dict-sme/seminarprogram_2026-2.html)
-- [12.-13.11. 2026: Tvåspråkiga ordböcker i en föränderlig värld, Helsingfors](https://www.sls.fi/sv/evenemang/spara-datumet-seminarium-om-tvasprakiga-ordbocker-i-en-foranderlig-varld/)
-- 5.-7.12. 2026: Arbeidssamling i Tromsø
-- [19.-21.5. 2027: Konference om Leksikografi i Norden](https://arnastofnun.is/is/nfl2027)
-  
-
-### Tidlegare
-- [Enspråkiga samiska ordböcker (28.09.-02.10.2026)](https://giellalt.github.io/dict-sme/seminarprogram_2026.html)
-
+</div>
 
 ## Møteprotokollar
 
@@ -64,6 +43,19 @@ Videoer fra det forrige grensesnittet
  [3.9.](https://divvungiellatekno.github.io/giellalt.uit.no/admin/dicts/260116.html/260903.html), 
  [21.9.](https://giellalt.github.io/dict-sme-nob/meetings/260921.html)
  
+
+## Arrangement
+
+### Kommande
+
+- [9.-12.12.2026: Arbeidsseminar om einspråkleg leksikografi, A3012, SVHUM, Tromsø](https://giellalt.github.io/dict-sme/seminarprogram_2026-2.html)
+- [19.-21.5. 2027: Konference om Leksikografi i Norden](https://arnastofnun.is/is/nfl2027)
+  
+
+### Tidlegare
+- [12.-13.11. 2026: Tvåspråkiga ordböcker i en föränderlig värld, Helsingfors](https://www.sls.fi/sv/evenemang/spara-datumet-seminarium-om-tvasprakiga-ordbocker-i-en-foranderlig-varld/)
+- [Enspråkiga samiska ordböcker (28.09.-02.10.2026)](https://giellalt.github.io/dict-sme/seminarprogram_2026.html)
+
  
 
 
