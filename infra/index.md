@@ -5,10 +5,11 @@
 <div class="twocolumn" markdown="1">
 
 - [Downloading giellalt repositories from Git and set up your files](SetUpTheFiles.html)
-- [A short introduction to using Git](gitcommands.html)
+- [Using Git (overview of all Git documentation)](GitOverview.md)
+- [A short introduction to using Git](gitcommands.md)
 - [New user overview](install-overview.html)
-- [The _gut_ tool (for working with multiple repositories)](https://github.com/divvun/gut),
-  [usage examples](GutUsageExamples.md), [more examples](GutDocumenation.md)
+- [The _gut_ tool (for working with multiple repositories)](https://github.com/divvun/gut):
+  [setup](SetUpGut.md), [usage examples](GutUsageExamples.md), [command overview](GutDocumenation.md)
 - [Installing XCode](InstallingXCode.html)
 - [Howto install HFST3](compiling_HFST3.html)
 - [Setup bash](docu-setup-bash.html)

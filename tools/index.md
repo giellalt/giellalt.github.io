@@ -24,6 +24,11 @@ We publish our documentation with [MarkDown](https://www.markdownguide.org/). cf
 
 The _language specific_ documentation is written either in the source files themselves or in the `lang-xxx/docs` folder. _Language independent_ documentation (= the pages you read just now) is written in [the repository giellalt.github.io](https://github.com/giellalt/giellalt.github.io) and _Tromsø-specific_ documentation is written in [the repository giellalt.uit.no](https://github.com/divvungiellatekno/giellalt.uit.no).
 
+## Version control
+
+Our source files are kept in `git` repositories on GitHub. See [Using Git](../infra/GitOverview.md), and
+[FileMerge](FileMerge.md) for comparing and merging files on the Mac.
+
 ## Compilers for morphology and morphophonology
 
 The project uses a set of morphological compilers which exists in two

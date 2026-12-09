@@ -25,8 +25,8 @@ such as [emacs](docu-emacs.html)  or [nano](TheNanoEditor.html).
 
 ## Work with the files on your own Windows machine
 
-You will need [TortoiseSVN](docu-svn-user-tortoisesvn.html)  to access the
-files.
+You will need a `git` client to access the files, see
+[Using Git](../infra/GitOverview.md).
 
 You will need a text editor (**not** a word processor like OpenOffice
 or MS Word) to edit the files. We recommend [EditPadLite](http://www.editpadlite.com).

@@ -61,6 +61,7 @@ title: GiellaLT – Language technology for all
 
 - [Beginners' introduction to unix](tools/newunix.html)
 - [Editors, compilers, testing tools](tools/index.html)
+- [Using `git`](infra/GitOverview.md)
 - [Application infrastructure](infra/ApplicationInfrastructure.md)
 - [Maturity classification](MaturityClassification.md)
 - [Where is what documented?](DocumentationGuide.md)

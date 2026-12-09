@@ -22,12 +22,12 @@ Bør vi ha ei sperre av noko slag på rotnivåfila? Korleis?
 ## Førebuingar
 
 - installer [gut](https://github.com/divvun/gut)
-- sjekk ut alle `lang`-repoar med kommandoen [her](https://github.com/divvun/giellalt-svn2git/blob/master/doc/GutUsageExamples.md) (Task 12)
+- sjekk ut alle `lang`-repoar med kommandoen [her](GutUsageExamples.md#task-2-clone-many-repos) (Task 2)
 
 ## Sjølve ignore-redigeringa
 
 - identifiser felles filer som ikkje blir ignorerte
-- fylg instruksjonane i [Task 9](https://github.com/divvun/giellalt-svn2git/blob/master/doc/GutUsageExamples.md)
+- fylg instruksjonane for [oppdatering frå templat](infraremake/HowToMergeUpdatesFromCore.md)
 
 **NB!** Merk at når slike massive endringar blir dytta ut til GitHub, så set det i gong bygging av så godt som alle repoar. Ein må rekna med over 1000 meldingar i Zulip.
 

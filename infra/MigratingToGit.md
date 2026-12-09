@@ -1,5 +1,8 @@
 # Migrating to `git`
 
+> **Historical document.** GitHub no longer supports `svn` access or password authentication, so those
+> instructions below do not work any more. See [Using Git](GitOverview.md) for current documentation.
+
 This document is meant for people having checked out language technology files from Giellatekno and Divvun in Tromsø, and want to migrate them from svn to the new repository at github. The migration happened **13.5.2020**.
 
 If you just need help on checking out files, read [the file setup document](SetUpTheFiles.html) instead.

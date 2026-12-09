@@ -17,7 +17,7 @@ where:
 - `-u` specifies that you want to use `https` instead of `ssh` for every interaction with GitHub (if that is what you want)
 - `-t <YOUR-GITHUB-TOKEN>` tells `gut` your GitHub access credentials - make sure you create a [GitHub Personal Access Token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) with the proper rights. Replace `<YOUR-GITHUB-TOKEN>` with the actual token.
 
-In order to use `gut`, have a look at [the gut usage page](https://github.com/divvun/gut/blob/main/USAGE.md).
+In order to use `gut`, have a look at [our usage examples](GutUsageExamples.md), [the command overview](GutDocumenation.md) and [the gut usage page](https://github.com/divvun/gut/blob/main/USAGE.md).
 
 The core functionality is a limited set of `git` commands, with the addition of a `--regex` option. Use the regex to write a pattern to match against repository names. Repository names matching the regex are the ones on which the `git` command will be applied.
 

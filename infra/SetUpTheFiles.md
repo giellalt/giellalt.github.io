@@ -2,7 +2,7 @@
 
 The files containing the linguistic source code (as well as other repositories) may be fetched from [their git repository](http://github.com/giellalt/).
 
-After having gone through **1**, scroll down to the chapter **[2. Set up the files](#2-set-up-the-files)** below to set up the files you just checked out.
+After having gone through **1**, scroll down to the chapter **[2. Working with the files](#2-working-with-the-files)** below to set up the files you just checked out.
 
 ## 1. Checkout instructions
 
@@ -37,11 +37,11 @@ git pull
 
 This will make sure all code is up-to-date, by getting all the latest changes from other developers, and merging them with the source code on your machine.
 
-When committing and pushing, your username and password is your GitHub username and password.
+To push your changes you must authenticate with GitHub, see [Git basics](gitcommands.md#authentication). The same page describes the most common commands.
 
 ### Graphical client or command line
 
-At UiT, we use (and have a university licence for) the `git` GUI client [Tower](https://www.git-tower.com/), but any graphical `git` client will do.
+At UiT, we use (and have a university licence for) the `git` GUI client [Tower](https://www.git-tower.com/), but any graphical `git` client will do. See [Using Git](GitOverview.md) for all our `git` documentation, including [how to resolve conflicts](ConflictResolutionGUI.md).
 
 ### Running commands for multiple `git` catalogues on the command line
 

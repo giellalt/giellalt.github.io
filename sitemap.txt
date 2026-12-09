@@ -175,8 +175,7 @@ https://giellalt.github.io/infra/GettingStartedOnAServer.html
 https://giellalt.github.io/infra/GettingStartedOnLinux.html
 https://giellalt.github.io/infra/GettingStartedOnTheMac.html
 https://giellalt.github.io/infra/GettingStartedOnWindows.html
-https://giellalt.github.io/infra/GitUsageNotes.html
-https://giellalt.github.io/infra/GithubMaintenance.html
+https://giellalt.github.io/infra/GitOverview.html
 https://giellalt.github.io/infra/Gitignore.html
 https://giellalt.github.io/infra/GutDocumenation.html
 https://giellalt.github.io/infra/HowToAddANewLanguage.html

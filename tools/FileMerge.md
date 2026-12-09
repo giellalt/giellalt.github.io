@@ -1,7 +1,8 @@
 # FileMerge
 
 FileMerge, [the Apple diff and merge tool provided as part of XCode](https://developer.apple.com/xcode/features/), is used
-in some cases to present various diffs for review.
+in some cases to present various diffs for review. It can also be used to
+[resolve Git conflicts from Tower](../infra/ConflictResolutionGUI.md).
 
 ## Usage
 
