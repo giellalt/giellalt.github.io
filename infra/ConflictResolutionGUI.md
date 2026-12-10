@@ -1,7 +1,5 @@
 # Resolving Git conflicts using Tower
 
-> **Work in progress:** screenshots and more detailed instructions will be added.
-
 See also [the overview of all Git documentation](GitOverview.md).
 
 ## Prerequisites
@@ -24,14 +22,14 @@ You need a merge tool that Tower knows about:
 
 ## Resolving the conflict
 
-- what does a conflict look like in Tower? _(to be written)_
-- what do you do? All the steps in Tower _(to be written)_
+- what does a conflict look like in Tower?
+- what do you do? All the steps in Tower
 - click both versions, and then **Merge file in "Tool name"**:
 
 ![Merge using FileMerge](images/TowerConflictMerge.png)
 
 - the actual conflict resolution is done in [FileMerge](../tools/FileMerge.md) or a similar tool
-- close the file in FileMerge (or the tool you use)
+- save and close the file in FileMerge (or the tool you use)
 - go back to Tower
 - commit the changes (i.e. the resolved conflict)
 
