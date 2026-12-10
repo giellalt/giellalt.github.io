@@ -11,5 +11,6 @@ export function render(repos) {
     }, {
         versionFile: 'tts-textproc-version.json',
         versionLabel: 'TTS version',
+        issues: { label: 'tts', header: 'TTS Issues' },
     });
 }
