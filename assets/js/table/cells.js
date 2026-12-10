@@ -41,11 +41,13 @@ export function addRLicense(repo) {
     ));
 }
 
-/** GitHub open-issue count badge. */
-export function addIssues(repo) {
+/** GitHub open-issue count badge, optionally restricted to issues labelled `label`. */
+export function addIssues(repo, label) {
+    const query = label ? '?q=' + encodeURIComponent(`state:open label:"${label}"`) : '';
+    const labelPath = label ? '/' + encodeURIComponent(label) : '';
     return cell(linkedBadge(
-        repo.html_url + '/issues',
-        badgeImg('https://img.shields.io/github/issues/giellalt/' + repo.name + '?label=I', 'GitHub Issues'),
+        repo.html_url + '/issues' + query,
+        badgeImg('https://img.shields.io/github/issues/giellalt/' + repo.name + labelPath + '?label=I', 'GitHub Issues'),
     ));
 }
 
