@@ -80,14 +80,15 @@ export const addLangRepoTable = (repos, mainFilter, filters) =>
         row: (repo) => langRow(repo, true),
     });
 
-// Language model overview: Documentation | Repository | Version | Lemma Count | Core CI
+// Language model overview: Documentation | Repository | Version | FST Issues | Lemma Count | Core CI
 function langModelOverviewHeader() {
     const tr = document.createElement('tr');
-    tr.appendChild(th('Documen&shy;tation', 'width: 25%;'));
-    tr.appendChild(th('Reposi&shy;tory', 'width: 25%;'));
+    tr.appendChild(th('Documen&shy;tation', 'width: 20%;'));
+    tr.appendChild(th('Reposi&shy;tory', 'width: 20%;'));
     tr.appendChild(th('Version', 'width: 15%;'));
+    tr.appendChild(th('FST Issues', 'width: 15%;'));
     tr.appendChild(th('Lemma Count', 'width: 15%;'));
-    tr.appendChild(th('Core CI', 'width: 20%;'));
+    tr.appendChild(th('Core CI', 'width: 15%;'));
     return tr;
 }
 
@@ -96,6 +97,7 @@ function langModelOverviewRow(repo) {
     row.appendChild(cell(addr(reponame2langname(repo.name), '/' + repo.name + '/')));
     row.appendChild(addRepo(repo));
     row.appendChild(addVersion(repo));
+    row.appendChild(addIssues(repo, 'fst'));
     row.appendChild(addLemmaCount(repo));
     row.appendChild(addCoreCI(repo));
     return row;
@@ -114,7 +116,7 @@ export const renderLangModelOverview = (repos, targets) =>
     renderMaturityBuckets({
         repos, mainFilter: 'lang-', targets, config: LANG_MODEL_MATURITY,
         header: langModelOverviewHeader, row: langModelOverviewRow,
-        colCount: 5, listItem: langModelLi,
+        colCount: 6, listItem: langModelLi,
     });
 
 // --- shared resources (SharedResources.md) --------------------------------
