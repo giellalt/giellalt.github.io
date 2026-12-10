@@ -25,7 +25,7 @@ function gramcheckHeader() {
     tr.appendChild(thLeft('Reposi&shy;tory'));
     tr.appendChild(th('Version', 'width: 11%; text-align: left;'));
     tr.appendChild(th('Rule Count', 'width: 11%; text-align: left;'));
-    tr.appendChild(th('Issues', 'width: 11%;'));
+    tr.appendChild(th('GC Issues', 'width: 11%;'));
     tr.appendChild(th('Core CI', 'width: 13%;'));
     return tr;
 }
