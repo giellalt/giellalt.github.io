@@ -5,7 +5,7 @@
 
 import { addr, cell, th, thLeft, repoLi } from './dom.js';
 import { reponame2langname } from './names.js';
-import { addRepo, addLemmaCount, addCoreCI } from './cells.js';
+import { addRepo, addIssues, addLemmaCount, addCoreCI } from './cells.js';
 import { fetchBadgeData, fetchVariantsData, endpointBadge } from './badges.js';
 import { renderMaturityBuckets } from './maturity.js';
 
@@ -24,6 +24,7 @@ function spellerHeader() {
     tr.appendChild(thLeft('Documen&shy;tation'));
     tr.appendChild(thLeft('Reposi&shy;tory'));
     tr.appendChild(th('Speller version', 'width: 11%; text-align: left;'));
+    tr.appendChild(th('Speller Issues', 'width: 11%;'));
     tr.appendChild(th('Lemma Count', 'width: 11%; text-align: left;'));
     tr.appendChild(th('Suggestion Quality', 'width: 30%; text-align: left;'));
     tr.appendChild(th('Core CI', 'width: 13%;'));
@@ -78,6 +79,7 @@ async function spellerRow(repo) {
     row.appendChild(cell(addr(reponame2langname(repo.name), '/' + repo.name + '/')));
     row.appendChild(addRepo(repo));
     row.appendChild(await versionCell(repo));
+    row.appendChild(addIssues(repo, 'speller'));
     row.appendChild(addLemmaCount(repo));
     row.appendChild(await suggestionCell(repo));
     row.appendChild(addCoreCI(repo));
@@ -92,5 +94,5 @@ const spellerLi = (repo) => repoLi(reponame2langname(repo.name), '/' + repo.name
 export const renderSpellerOverview = (repos, targets) =>
     renderMaturityBuckets({
         repos, mainFilter: 'lang-', targets, config: MATURITY,
-        header: spellerHeader, row: spellerRow, colCount: 6, listItem: spellerLi,
+        header: spellerHeader, row: spellerRow, colCount: 7, listItem: spellerLi,
     });
