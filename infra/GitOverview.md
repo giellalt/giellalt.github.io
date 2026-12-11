@@ -6,7 +6,7 @@ This page collects all documentation on how to use `git` and GitHub with the Gie
 
 - [Download (clone) the repositories and set up your files](SetUpTheFiles.md)
 - [Git basics](gitcommands.md): clients, authentication and the most common commands, on the command line and in Tower
-- [Resolving conflicts using Tower](ConflictResolutionGUI.md) (work in progress)
+- [Resolving conflicts using Tower](ConflictResolutionGUI.md)
 - [Using FileMerge](../tools/FileMerge.md) to compare and merge files (macOS only)
 - [Git settings on the Mac](GettingStartedOnTheMac.md#git-setups)
 
