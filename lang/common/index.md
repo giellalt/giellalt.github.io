@@ -25,7 +25,23 @@ There is machinery in place to handle systematic variation in things like **orth
 
 ## Constraint grammar
 
-(documentation to course spring 2027 in here, forthcoming)
+### Documentation to Nordplus course spring 2027
+
+- [Short intro (Wikipedia)](https://en.wikipedia.org/wiki/Constraint_grammar)
+- [Vislcg3-sida](https://edu.visl.dk/constraint_grammar.html)
+- [Vislcg3 basic tutorial](https://edu.visl.dk/cg3_howto.pdf)
+- [vislcg3-dokumentasjonen](https://edu.visl.dk/cg3/single/)
+- [vislcg3 lab](https://edu.visl.dk/cglab.htm)
+
+### Regression testing
+
+Stand in `lang-xxx` (where xxx = your language) and do
+
+`sh devtools/check_analysis_regressions.sh --help`
+
+The command documents **regression testing**.
+
+
 
 ## Shared resources
 
