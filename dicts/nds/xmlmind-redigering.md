@@ -49,7 +49,12 @@ Kopier det som du har gjort til ei notatdokument og velg **no** for å lagre dic
 
 
 ### Hurtigtaster med vårt XML Mind tilleggsprogram
-Vårt tilleggsprogram legger til en rekke nye hurtigtaster for redigering og navigering.
+
+Vårt tilleggsprogram legger til en rekke nye hurtigtaster for
+redigering og navigering. Det er så langt i bruk bare for den
+enspråklige nordsamiske ordboka.
+
+
 Se hvordan man setter det opp lenger ned.
 
 
