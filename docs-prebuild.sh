@@ -11,5 +11,8 @@ bundle exec ruby fetch_github_repos.rb
 # already has Ruby (and the shared Gemfile) set up by the time this script
 # runs; install Node yourself here since most repos don't need it.
 #
-# npm install -g @slidev/cli @slidev/theme-default @slidev/theme-seriph playwright-chromium
+# Always use the latest Slidev. Since 53.5.0 the MDC syntax (`mdc: true`,
+# used by our slides) needs the separate @slidev/addon-comark package.
+# npm install -g @slidev/cli @slidev/addon-comark \
+#     @slidev/theme-default @slidev/theme-seriph playwright-chromium
 # CI=true NODE_ENV=production ./build-slidev.sh
