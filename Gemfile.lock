@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/giellalt/jekyll-theme-giellalt.git
-  revision: 121eb9ab51a6ada14577df5078ae9e8c9058e40e
+  revision: 8ff110fbdfb86ff4f0b7bf38f597d2f1279fff9f
   branch: main
   specs:
     jekyll-theme-giellalt (0.1.0)
