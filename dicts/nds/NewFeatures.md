@@ -24,6 +24,28 @@ Klikk på eit symbol og få translitterasjon
 
 TODO: Gå attende i svn-historia og få fram IPA-fst-en (i dag er den endra til eit ortografisk output). Som alternativ kunne vi vurdere Wiktionary sitt skript.
 
+
+### Integrere talords- og årstalsgenerering i nds
+
+Her er dei 10 vanlegaste oppslaga som inneheld tal med opp til 4
+siffer (frekvens til venstre):
+
+```
+   3685 2026
+   2998 2027
+   1156 2025
+    374 1
+    148 3
+    120 2
+    107 2024
+     94 2023
+     77 0
+     69 11
+```
+
+Med andre ord: Brukarane vil ha årstal og låge tal. Det bör dei få.
+
+
 ### Ny logo (og mindre logo for Reader)
 
 Status: TODO
