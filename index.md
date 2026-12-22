@@ -17,10 +17,7 @@ title: GiellaLT – Language technology for all
 
 
 > [!WARNING]
-> UiT has restricted the access to its servers from 12:00 on 22 December
-> to 08:00 on 4 January 2026. The NDS dictionaries and other Giellatekno
-> services will be unavailable during this period. Staff can log in via
-> VPN and use the services as usual.
+> UiT has restricted the access to its servers from 12:00 on 22 December to 08:00 on 4 January 2026. The NDS dictionaries and other Giellatekno services will be unavailable during this period. Staff can log in via VPN and use the services as usual.
 
 
 ## [Getting started](infra/GettingStarted.html)
