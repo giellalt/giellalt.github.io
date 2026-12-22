@@ -1,17 +1,15 @@
 # Webdict
 
 Webdict is a website which presents Giellatekno dictionaries. It is currently
-running on [gtweb.uit.no/webdict/](https://gtweb.uit.no/webdict/).
+running here:
 
-
-<div style="border-left: 4px solid #9a6700; background: #fff8c5; color: #24292f; padding: 0.75rem 1rem; margin: 1rem 0;">
-  <p style="margin: 0 0 0.4rem; color: #7a5100;"><strong>22.12. 2026</p>
-  <p style="margin: 0;">UiT has restricted access to its servers from
-  12:00 on 22 December to 08:00 on 4 January 2026. Some dictionaries
-  are still available in an offline format.</p>
-</div>
+- [gtweb.uit.no/webdict/](https://gtweb.uit.no/webdict/).
 
 ## List of some offline web dictionaries for download
+
+**UiT has restricted access to its servers from
+12:00 on 22 December to 08:00 on 4 January 2026. Some dictionaries
+are still available in an offline format.**
 
 Download your dictionaries, double click to open and then open it in
 any web browser. Write the beginning of the word and candidate words
