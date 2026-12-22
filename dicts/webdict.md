@@ -10,21 +10,16 @@ running here:
 **UiT has restricted access to its servers from
 12:00 on 22 December to 08:00 on 4 January 2026. Some dictionaries
 are still available in an offline format.**
-
+.
 Download your dictionaries, double click to open and then open it in
 any web browser. Write the beginning of the word and candidate words
-become visible.
+become visible (rememmber to došnload both directions)
 
-- [Finnish - Inari Saami](webdicts/giellatekno-fin-smn.html.zip)
-- [Finnish - North Saami](webdicts/giellatekno-fin-sme.html.zip)
-- [Inari Saami - Finnish](webdicts/giellatekno-smn-fin.html.zip)
-- [Kven - Norwegian](webdicts/giellatekno-fkv-nob.html.zip)
-- [North Saami - Finnish](webdicts/giellatekno-sme-fin.html.zip)
-- [North Saami - Norwegian](webdicts/giellatekno-sme-nob.html.zip)
-- [Norwegian - Kven](webdicts/giellatekno-nob-fkv.html.zip)
-- [Norwegian - North Saami](webdicts/giellatekno-nob-sme.html.zip)
-- [Norwegian - South Saami](webdicts/giellatekno-nob-sma.html.zip)
-- [South Saami - Norwegian](webdicts/giellatekno-sma-nob.html.zip)
+- [Inari Saami - Finnish](webdicts/giellatekno-smn-fin.html.zip) // [Finnish - Inari Saami](webdicts/giellatekno-fin-smn.html.zip) 
+- [Kven - Norwegian](webdicts/giellatekno-fkv-nob.html.zip) // [Norwegian - Kven](webdicts/giellatekno-nob-fkv.html.zip)
+- [North Saami - Finnish](webdicts/giellatekno-sme-fin.html.zip) // [Finnish - North Saami](webdicts/giellatekno-fin-sme.html.zip)
+- [North Saami - Norwegian](webdicts/giellatekno-sme-nob.html.zip) // [Norwegian - North Saami](webdicts/giellatekno-nob-sme.html.zip)
+-  [South Saami - Norwegian](webdicts/giellatekno-sma-nob.html.zip) // [Norwegian - South Saami](webdicts/giellatekno-nob-sma.html.zip)
 
 
 
