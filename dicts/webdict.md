@@ -10,10 +10,11 @@ running here:
 **UiT has restricted access to its servers from
 12:00 on 22 December to 08:00 on 4 January 2026. Some dictionaries
 are still available in an offline format.**
-.
-Download your dictionaries, double click to open and then open it in
-any web browser. Write the beginning of the word and candidate words
-become visible (rememmber to došnload both directions)
+
+Download your dictionaries, double click to open and then (double
+click again to) open it in your web browser. Write the beginning of
+the word you want to look up and candidate words become visible
+(rememmber to doΩnload both directions of each language pair).
 
 - [Inari Saami - Finnish](webdicts/giellatekno-smn-fin.html.zip) // [Finnish - Inari Saami](webdicts/giellatekno-fin-smn.html.zip) 
 - [Kven - Norwegian](webdicts/giellatekno-fkv-nob.html.zip) // [Norwegian - Kven](webdicts/giellatekno-nob-fkv.html.zip)
