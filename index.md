@@ -21,7 +21,7 @@ title: GiellaLT – Language technology for all
   <p style="margin: 0 0 0.4rem; color: #7a5100;"><strong>⚠ Warning</strong></p>
   <p style="margin: 0;">UiT has restricted access to its servers from 12:00 on 22 December to 08:00 on 4 January 2026. The NDS dictionaries and other Giellatekno services will be unavailable during this period. Staff can log in via VPN and use the services as usual.</p>
 <p>Some dictionaries are available offline (without paradigms and
-  example sentences), cf. <a href="dicts/webdicts.html">the webdict
+  example sentences), cf. <a href="dicts/webdict.html">the webdict
   page<a> for files to download.</p>
 </div>
 
