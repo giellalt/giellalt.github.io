@@ -15,6 +15,14 @@ title: GiellaLT – Language technology for all
 [![Technology bugs](https://img.shields.io/github/issues-search?label=Technology%20bugs&query=user%3Adivvun%20state%3Aopen&style=plastic)](https://github.com/search?q=user%3Adivvun+state%3Aopen&type=Issues&ref=advsearch&l=&l=)
 [![Static Badge](https://img.shields.io/badge/Buildkite-Dashboard-green?style=plastic)](https://builds.giellalt.org)
 
+
+> [!WARNING]
+> UiT has restricted the access to its servers from 12:00 on 22 December
+> to 08:00 on 4 January 2026. The NDS dictionaries and other Giellatekno
+> services will be unavailable during this period. Staff can log in via
+> VPN and use the services as usual.
+
+
 ## [Getting started](infra/GettingStarted.html)
 
 ## Language source code & linguistics
